@@ -1,4 +1,4 @@
-// js/capacitor.js
+// js/capacitor.js this is a test
 import * as THREE from 'three';
 import { scene } from './globals.js';
 
